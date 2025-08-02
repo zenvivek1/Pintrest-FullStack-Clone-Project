@@ -1,0 +1,156 @@
+/* General card styles */
+.user-card1 {
+  position: relative;
+  width: 80% ;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.card{
+  min-height: 200px;
+  margin-bottom: 15px
+}
+/* Card cover styles */
+.card-cover1 {
+  margin-bottom: 0rem;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.container2{
+    display: flex;
+    gap: 15px;
+    width: 80%;
+    margin: 20px auto;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.btn1 {
+  width: 30%;
+  height: 40px;
+  border: hidden;
+  border-radius: 20px;
+  font-size: 18px;
+  margin: 5px 10px;
+}
+
+.int {
+  background-color: #e23d2b;
+  margin: 10px 0px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.t1{
+    font-size: 22px;
+}
+
+/* Avatar wrapper - positioned relative to contain the absolutely positioned avatar */
+.avatar-wrapper1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 95%;
+  left: 50%;
+  transform: translate(-50%, -100%);
+  z-index: 10;
+}
+
+/* Avatar styling */
+
+.avatar-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid rgb(0, 0, 0); /* Optional, adds a border for visual emphasis */
+}
+
+/* Card body styling */
+.card-body1 {
+  padding: 0px 0px 15px 0px;
+  text-align: center;
+  flex-grow: 1;
+  z-index: 5;
+  position: relative;
+}
+
+/* Card name styling */
+.card-name1 {
+  margin-top: 0rem;
+  margin-bottom: 0.25rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Card information styling */
+.card-info1 {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #797979;
+  margin: 6px;
+}
+
+/* Dark mode styles */
+.body1 {
+  background-color: #f1f1f1;
+  color: #000000;
+}
+
+body.dark-mode .user-card {
+  background-color: #2d3748;
+}
+
+body.dark-mode .card-info {
+  color: #000000;
+}
+
+.logout1{
+  text-align: center;
+  text-decoration: none;
+  padding: 10px;
+  width: 100px;
+  position: absolute;
+  z-index: 10;
+  top: 5%;
+  right: 5%;
+  background-color: #e23d2b;
+  border-radius: 20px ;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.choosefile{
+  padding: 15px;
+}
+
+/* Works for WebKit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Light grey track */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0392b;  /* Your red theme maybe */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e74c3c; /* Lighter red on hover */
+}
